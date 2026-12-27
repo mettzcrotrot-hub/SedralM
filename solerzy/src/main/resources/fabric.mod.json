@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "manipulator",
+  "version": "1.30.0",
+  "name": "Solerzy Client",
+  "description": "Solerzy Client is built for PvP. Track your reach, FPS, ping and coordinates with movable HUD modules, then boost performance by trimming entities, particles, shadows and clouds. Low fire, low shield, no hurt cam and fullbright keep your view clear. One clean menu, every toggle, more frames, better fights.",
+  "license": "All-Rights-Reserved",
+  "authors": [
+    "JacobUn"
+  ],
+  "contributors": [
+    "SedralM"
+  ],
+  "icon": "assets/manipulator/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.manipulator.ManipulatorClient"
+    ],
+    "modmenu": [
+      "dev.manipulator.ModMenuHook"
+    ]
+  },
+  "mixins": [
+    "manipulator.mixins.json",
+    "manipulator.brand.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "required": false,
+ "package": "dev.manipulator.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "client": [
+  "TabBadgeMixin",
+  "NameBadgeMixin",
+  "InventoryBrandMixin",
+  "CreativeBrandMixin"
+ ],
+ "injectors": {
+  "defaultRequire": 0
+ }
+}

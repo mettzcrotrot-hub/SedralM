@@ -1,0 +1,16 @@
+{
+ "required": false,
+ "package": "dev.manipulator.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "client": [
+  "EntityMixin",
+  "BlockEntityMixin",
+  "ParticleMixin",
+  "FireMixin",
+  "HandMixin",
+  "OptionAccessor"
+ ],
+ "injectors": {
+  "defaultRequire": 0
+ }
+}

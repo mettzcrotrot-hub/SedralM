@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "healthhud",
+  "version": "1.0.0",
+  "name": "HealthHud",
+  "authors": ["SedralM"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.healthhud.HealthHud"] },
+  "depends": { "minecraft": "26.1.2", "fabricloader": ">=0.19.3", "fabric-api": "*", "java": ">=25" }
+}
